@@ -1,4 +1,4 @@
-# Welcome to the python_group_project-tentative wiki!
+# Welcome to the CoinFlip wiki!
 
 ## User/registration
 
