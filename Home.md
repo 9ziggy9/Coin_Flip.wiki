@@ -1,6 +1,7 @@
 # Welcome to the CoinFlip wiki!
 
 ## User/registration
+#### --> Authentication/registration
 
 ## Buy/sell crypto
 #### --> (Transaction logging)
