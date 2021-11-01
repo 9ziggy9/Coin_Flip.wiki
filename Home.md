@@ -3,15 +3,19 @@
 ## User/registration
 
 ## Buy/sell crypto
-### Transaction messages
+#### --> (Transaction logging)
 
 ## Data visualization
+#### --> Render SVG graphs in real time from finnhub API
 
-## Search bar
+## Search
+#### --> Query table of available crypto currencies
 
 ## Crypto watch/list
+#### --> Comparison of relative prices of crypto currencies (relative change)
 
 ## BONUS: help/messaging bot
+#### --> user support ????
 
 #### DB tables
 purchases <-- user
