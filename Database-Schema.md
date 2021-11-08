@@ -1,4 +1,4 @@
-![Database Schema](https://cdn.discordapp.com/attachments/905951548281081866/906317065261035561/Untitled.png)
+![Database Schema](https://cdn.discordapp.com/attachments/905951548281081866/907325880395763813/Untitled_1.png)
 
 Query to obtain all user transactions
 GET /transactions/:user_id
